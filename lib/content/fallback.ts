@@ -22,8 +22,8 @@ import type {
 export const fallbackSiteSettings: SiteSettings = {
   announcementEnabled: true,
   announcementText:
-    "DEF CON 34 has wrapped. Next up: BTV CTF @ EkoParty 2026 at BlueSpace, Buenos Aires — October 7–9.",
-  announcementUrl: "/challenges/ekoparty-2026-bluespace",
+    "Next up: BTV CTF @ BSidesPhilly 2026 at Philadelphia, PA — December 11.",
+  announcementUrl: "/challenges/bsidesphilly-2026",
   ctfPlatformName: "MetaCTF",
   ctfPlatformUrl: "https://mctf.io/btv",
   discordUrl: "https://discord.gg/blueteamvillage",
