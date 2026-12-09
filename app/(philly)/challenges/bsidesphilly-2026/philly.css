@@ -1,0 +1,6 @@
+.philly-page :is(a, button, select, summary):focus-visible {
+  outline: 3px solid #6ccdb8;
+  outline-offset: 4px;
+}
+.philly-page section[id], .philly-page h1[id] { scroll-margin-top: 1.5rem; }
+.philly-page .philly-link { color: #3fb3d6; text-decoration: underline; text-underline-offset: 4px; }
