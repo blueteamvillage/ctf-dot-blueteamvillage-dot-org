@@ -7,7 +7,7 @@ import { IconChip } from "@/components/dc34/icon-chip"
 import { PillBadge } from "@/components/dc34/pill-badge"
 import type { EventInfo, SiteSettings } from "@/lib/contentful/types"
 
-const EKOPARTY_HREF = "/challenges/ekoparty-2026-bluespace"
+const NEXT_EVENT_HREF = "/challenges/bsidesphilly-2026"
 
 export function Hero({
   event,
@@ -70,7 +70,7 @@ export function Hero({
         <PillBadge>{event.dates} · Las Vegas</PillBadge>
         {isClosed ? (
           <PillBadge>
-            Next up: <span className="text-teal-bright">EkoParty 2026</span>
+            Next up: <span className="text-teal-bright">BSidesPhilly 2026</span>
           </PillBadge>
         ) : (
           <PillBadge>
@@ -84,8 +84,8 @@ export function Hero({
       {isClosed ? (
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button asChild size="lg">
-            <Link href={EKOPARTY_HREF}>
-              BTV CTF @ EkoParty 2026
+            <Link href={NEXT_EVENT_HREF}>
+              BTV CTF @ BSidesPhilly 2026
               <ArrowRight aria-hidden />
             </Link>
           </Button>

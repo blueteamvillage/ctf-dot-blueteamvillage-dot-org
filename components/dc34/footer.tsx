@@ -6,6 +6,7 @@ import type { SiteSettings } from "@/lib/contentful/types"
 
 const siteLinks = [
   { href: "/challenges", label: "Challenges" },
+  { href: "/challenges/bsidesphilly-2026", label: "BSidesPhilly 2026" },
   { href: "/challenges/ekoparty-2026-bluespace", label: "EkoParty 2026" },
   { href: "/setup", label: "Setup" },
   { href: "/rules", label: "Rules" },
@@ -46,8 +47,8 @@ export function Footer({ settings }: { settings: SiteSettings }) {
               <span className="font-black text-white">BTV CTF</span>
             </Link>
             <p className="text-sm leading-relaxed text-haze">
-              Blue Team Village&apos;s defender-focused CTF at EkoParty 2026 —
-              BlueSpace, Buenos Aires.
+              Blue Team Village&apos;s defender-focused CTF at BSidesPhilly
+              2026 — Philadelphia.
             </p>
           </div>
 
@@ -137,7 +138,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
         <GradientDivider className="my-8" />
 
         <p className="font-mono text-xs text-haze">
-          © {new Date().getFullYear()} Blue Team Village · EkoParty · Buenos Aires
+          © {new Date().getFullYear()} Blue Team Village · BSidesPhilly · Philadelphia
         </p>
       </div>
     </footer>
