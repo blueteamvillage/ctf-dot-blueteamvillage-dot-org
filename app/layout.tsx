@@ -17,15 +17,15 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Blue Team Village CTF",
   description:
-    "Blue Team Village's capture-the-flag competitions — malware forensics, container and cloud investigation, and incident response. Next up: BTV CTF @ EkoParty 2026, BlueSpace Buenos Aires, October 7–9.",
+    "Blue Team Village's capture-the-flag competitions — malware forensics, container and cloud investigation, and incident response. Next up: BTV CTF @ BSidesPhilly 2026, Philadelphia, December 11.",
   metadataBase: new URL("https://ctf.blueteamvillage.org"),
   applicationName: "Blue Team Village CTF",
   keywords: [
     "Blue Team Village",
     "BTV CTF",
     "DEF CON 34",
+    "BSidesPhilly 2026",
     "EkoParty 2026",
-    "BlueSpace",
     "Project Obsidian",
     "capture the flag",
     "malware forensics",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Blue Team Village CTF",
     description:
-      "Pull down a container, work out what the malware did, and prove it — flag by flag. Next: BTV CTF @ EkoParty 2026, Buenos Aires.",
+      "Pull down a container, work out what the malware did, and prove it — flag by flag. Next: BTV CTF @ BSidesPhilly 2026, Philadelphia.",
     url: "https://ctf.blueteamvillage.org",
     siteName: "Blue Team Village CTF",
     locale: "en_US",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Blue Team Village CTF",
     description:
-      "Pull down a container, work out what the malware did, and prove it — flag by flag. Next: BTV CTF @ EkoParty 2026, Buenos Aires.",
+      "Pull down a container, work out what the malware did, and prove it — flag by flag. Next: BTV CTF @ BSidesPhilly 2026, Philadelphia.",
     images: ["/obsidian.png"],
   },
   robots: {

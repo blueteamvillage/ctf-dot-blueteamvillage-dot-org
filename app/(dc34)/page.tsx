@@ -41,21 +41,21 @@ export default async function HomePage() {
               Next event
             </p>
             <h2 className="mt-2 text-3xl font-black text-white">
-              BTV CTF @ EkoParty 2026
+              BTV CTF @ BSidesPhilly 2026
             </h2>
             <p className="mt-3 flex flex-wrap items-center gap-2 text-sm text-mist">
               <MapPin className="h-4 w-4 text-teal-bright" aria-hidden />
-              BlueSpace · Centro de Convenciones Buenos Aires · October 7–9, 2026
+              Roosevelt Room · Live! Casino &amp; Hotel Philadelphia · Friday, December 11, 2026
             </p>
             <p className="mt-4 max-w-2xl leading-relaxed text-mist">
-              Sixteen challenges adapted from Project Obsidian — malware
-              forensics, an incident-response capstone, and a browser-based
-              OSINT/GEOSINT track. Scored in SkillBit, in Spanish and English.
+              The 24-challenge Ekoparty lineup, adapted from Project Obsidian —
+              malware forensics, incident response, and a browser-based
+              OSINT/GEOSINT track. On site at BSidesPhilly, 9 AM–5 PM Eastern.
             </p>
             <div className="mt-6">
               <Button asChild size="lg">
-                <Link href="/challenges/ekoparty-2026-bluespace">
-                  See the EkoParty 2026 lineup
+                <Link href="/challenges/bsidesphilly-2026">
+                  See the BSidesPhilly 2026 lineup
                   <ArrowRight aria-hidden />
                 </Link>
               </Button>
