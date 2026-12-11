@@ -23,6 +23,7 @@ import { Button } from "@/components/ui/button"
 import {
   DISCORD_URL,
   EVENT_URL,
+  JOIN_URL,
   GEOSINT_URL,
   phillyChallenges,
 } from "@/lib/content/bsidesphilly"
@@ -121,7 +122,7 @@ export default function BSidesPhillyPage() {
 
         <div className="mt-10 flex flex-col flex-wrap justify-center gap-3 sm:flex-row">
           <Button asChild size="lg">
-            <a href={EVENT_URL} target="_blank" rel="noopener noreferrer">
+            <a href={JOIN_URL} target="_blank" rel="noopener noreferrer">
               Join the CTF
               <ExternalLink aria-hidden />
             </a>
@@ -171,7 +172,7 @@ export default function BSidesPhillyPage() {
           <ol className="space-y-3">
             {[
               <>Join us on site in the Roosevelt Room at BSidesPhilly.</>,
-              <><a href={EVENT_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>Join the CTF</a>, sign in, and compete solo or form a team of up to 8 people.</>,
+              <><a href={JOIN_URL} target="_blank" rel="noopener noreferrer" className={linkClass}>Join the CTF</a>, sign in, and compete solo or form a team of up to 8 people.</>,
               <>Choose a problem and read its approved resources and exact environment instructions.</>,
               <>Investigate the evidence and submit your answer in the corresponding event 705 problem.</>,
               <>Ask BTV organizers in the room or on Discord for help. Do not share flags or answers.</>,
@@ -333,7 +334,7 @@ export default function BSidesPhillyPage() {
             </a>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <a href={EVENT_URL} target="_blank" rel="noopener noreferrer">
+            <a href={JOIN_URL} target="_blank" rel="noopener noreferrer">
               Join the CTF
               <ExternalLink aria-hidden />
             </a>

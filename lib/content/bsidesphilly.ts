@@ -1,6 +1,7 @@
 // Frozen public Ekoparty lineup; event 705 problem IDs verified December 8, 2026.
 // Keep historical catalogs and private organizer materials out of this file.
 export const EVENT_URL = "https://compete.metactf.com/705/"
+export const JOIN_URL = "https://skbt.io/btvphilly26"
 export const DISCORD_URL = "https://discord.gg/blueteamvillage"
 export const GEOSINT_URL = "https://geosint.blueteamvillage.org/"
 
